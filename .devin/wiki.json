@@ -1,0 +1,13 @@
+{
+  "repo_notes": [
+    {
+      "content": "Use only the public README and fictional, non-sensitive examples. Keep private reports and issue text out of the wiki. Do not infer product internals, undocumented procedures, specific forms or service guarantees."
+    }
+  ],
+  "pages": [
+    {
+      "title": "Where to send Incipit feedback",
+      "purpose": "Use `README.md` to distinguish ordinary public bug reports and non-security feedback from private vulnerability reporting through the Security tab. Give one fictional example per channel."
+    }
+  ]
+}
